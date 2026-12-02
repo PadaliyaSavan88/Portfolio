@@ -53,6 +53,8 @@ The `@google-cloud/vertexai` package is the official SDK for accessing Gemini mo
 
 This is the most common stumbling block. Vertex AI uses Google Cloud's IAM, not simple API keys. You have two options:
 
+> Seeing "API keys are disallowed" or wondering about express mode keys? See [Vertex AI API Key vs ADC in Node.js](/blogs/vertex-ai-api-key-vs-adc-nodejs).
+
 ### Option 1: Application Default Credentials (ADC) — For Local Development
 
 Run this once in your terminal:
