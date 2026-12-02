@@ -76,6 +76,9 @@ Savan Padaliya is a Full Stack AI Engineer with 4+ years of experience building 
 - [How to Write Requirements for Developers](https://savanpadaliya.com/blogs/write-product-requirements-for-developers): How non-technical founders write requirements a developer can build from: problem statement, success criteria, user stories, acceptance criteria, out-of-scope list and a copyable template.
 - [When to Rewrite Your MVP (and When Not To)](https://savanpadaliya.com/blogs/when-to-rewrite-your-mvp): Five signs a full rewrite is justified, four signs it is not, a decision table, and how to move from MVP to production incrementally with the strangler fig pattern.
 - [Do You Need Kafka? A Guide for Startups](https://savanpadaliya.com/blogs/event-driven-architecture-kafka-startups): Why most startups do not need Kafka, what to use instead (BullMQ, SQS, Redis Streams, the transactional outbox on Postgres) and the signs Kafka has become the right call.
+- [OpenAI SDK with Vertex AI in Node.js](https://savanpadaliya.com/blogs/vertex-ai-openai-compatible-api-nodejs): How to call Gemini and gpt-oss on Vertex AI with the OpenAI Node.js SDK: base URL, access-token auth with refresh, streaming, tool calls, JSON output and ignored parameters.
+- [Vertex AI API Key vs ADC in Node.js](https://savanpadaliya.com/blogs/vertex-ai-api-key-vs-adc-nodejs): When to use an express mode API key, a standard API key or Application Default Credentials, how to enable the Vertex AI API, and how to fix the "API keys are disallowed" error.
+- [Vertex AI Virtual Try-On API in Node.js](https://savanpadaliya.com/blogs/vertex-ai-virtual-try-on-api-nodejs): Calling virtual-try-on-001 with @google/genai recontextImage in Node.js and TypeScript, every config option, production limits, and planning for its March 2027 retirement.
 
 ## Free Developer Tools
 

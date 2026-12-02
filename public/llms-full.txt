@@ -326,6 +326,24 @@ Published: 2026-07-19
 Description: An architecture decision guide on when startups need Apache Kafka and what to use instead.
 Topics covered: What event-driven architecture is, Kafka versus message queues (RabbitMQ, SQS, BullMQ), alternatives for background jobs and fan-out (BullMQ, Amazon SQS, Redis Pub/Sub, Redis Streams, SNS), the transactional outbox pattern, five signs Kafka is the right choice, the operational cost of Kafka including KRaft mode, managed options (Confluent Cloud, Amazon MSK, Redpanda), and how to keep the option open.
 
+### OpenAI SDK with Vertex AI in Node.js
+URL: https://savanpadaliya.com/blogs/vertex-ai-openai-compatible-api-nodejs
+Published: 2026-10-26
+Description: A Node.js guide to Vertex AI's OpenAI-compatible Chat Completions endpoint, for teams running OpenAI code on Google Cloud.
+Topics covered: The endpoints/openapi base URL (global and regional), Google Cloud access tokens as the apiKey with automatic refresh via google-auth-library, google/ model IDs for Gemini, OpenAI's open-weight gpt-oss models on Vertex AI (openai/gpt-oss-120b-maas) versus proprietary GPT models, streaming, tool calling, json_schema structured output, reasoning_effort mapping to thinking budgets, extra_body.google options, supported versus silently ignored parameters, and when to use @google/genai instead.
+
+### Vertex AI API Key vs ADC in Node.js
+URL: https://savanpadaliya.com/blogs/vertex-ai-api-key-vs-adc-nodejs
+Published: 2026-11-07
+Description: How to choose between Vertex AI express mode API keys, standard API keys and Application Default Credentials in Node.js, and how to fix common auth errors.
+Topics covered: Express mode (90-day free tier, global endpoint, x-goog-api-key, model rate limits), standard API keys on billed projects, ADC lookup order, service account impersonation, Cloud Run attached service accounts, the "API keys are disallowed, use ADC" org policy message, service account key (JSON key) risks and Workload Identity Federation, enabling aiplatform.googleapis.com and roles/aiplatform.user, and how @google/genai chooses between apiKey and project/location.
+
+### Vertex AI Virtual Try-On API in Node.js
+URL: https://savanpadaliya.com/blogs/vertex-ai-virtual-try-on-api-nodejs
+Published: 2026-11-19
+Description: A Node.js and TypeScript guide to Google's virtual-try-on-001 model on Vertex AI, including its deprecation and March 2027 retirement.
+Topics covered: What Virtual Try-On does, model specs and supported regions, ai.models.recontextImage in @google/genai, a typed TypeScript wrapper, every config option mapped to REST parameters, the raw :predict request, filtered results, one garment per call and chaining for outfits, latency, consent, cost and quotas, and a migration plan to Gemini image models.
+
 ## Free Developer Tools
 
 14 free, client-side developer utilities hosted at https://savanpadaliya.com/tools. All tools run entirely in the browser — no data is sent to any server, no sign-up required.

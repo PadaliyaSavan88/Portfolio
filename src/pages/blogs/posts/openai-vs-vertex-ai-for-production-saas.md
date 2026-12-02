@@ -150,4 +150,4 @@ OpenAI lock-in is primarily prompt and integration lock-in — not just API key 
 Yes. Many production teams use both — OpenAI for tasks where GPT-4o or o1 excels, and Vertex AI for high-volume lower-cost tasks using Gemini 1.5 Flash. Abstract your LLM calls behind a provider interface that accepts model and messages, then route to the appropriate client based on the task type.
 
 **Does Vertex AI support OpenAI-compatible API endpoints?**  
-Yes. Vertex AI's Model Garden includes an OpenAI-compatible endpoint that lets you use the OpenAI SDK syntax with Gemini models by setting a custom base URL. This simplifies migration experiments and allows teams to switch between providers without rewriting their SDK call patterns.
+Yes. Vertex AI's Model Garden includes an OpenAI-compatible endpoint that lets you use the OpenAI SDK syntax with Gemini models by setting a custom base URL. This simplifies migration experiments and allows teams to switch between providers without rewriting their SDK call patterns. For working Node.js code, see [OpenAI SDK with Vertex AI in Node.js](/blogs/vertex-ai-openai-compatible-api-nodejs).
